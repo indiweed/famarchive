@@ -1,0 +1,58 @@
+.btn {
+  font-family: 'Inter', sans-serif;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ghost {
+  color: #5B7B9A;
+  border: 1px solid #5B7B9A;
+  background: transparent;
+}
+
+.danger {
+  background: #C0392B;
+  color: #fff;
+}
+
+.disabled {
+  background: #999;
+  color: #5a5a5a;
+}
+
+.secondary {
+  background: #4A6B5D;
+  color: #fff;
+}
+
+.primary {
+  background: #C97B5D;
+  color: #fff;
+}
+
+.small {
+  border-radius: 8px;
+  height: 32px;
+  font-size: 12px;
+  padding: 0 12px;
+}
+
+.medium {
+  border-radius: 10px;
+  height: 40px;
+  font-size: 14px;
+  padding: 0 16px;
+}
+
+.large {
+  border-radius: 12px;
+  height: 48px;
+  font-size: 16px;
+  padding: 0 20px;
+}
